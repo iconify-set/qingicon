@@ -268,6 +268,9 @@ enum Qingicon: string
     /** @see https://icones.js.org/collection/qingicon?icon=qingicon:album-arrow-up */
     case AlbumArrowUp = 'qingicon:album-arrow-up';
 
+    /** @see https://icones.js.org/collection/qingicon?icon=qingicon:album-close */
+    case AlbumClose = 'qingicon:album-close';
+
     /** @see https://icones.js.org/collection/qingicon?icon=qingicon:album-disc */
     case AlbumDisc = 'qingicon:album-disc';
 
@@ -513,6 +516,9 @@ enum Qingicon: string
 
     /** @see https://icones.js.org/collection/qingicon?icon=qingicon:archive-bundle */
     case ArchiveBundle = 'qingicon:archive-bundle';
+
+    /** @see https://icones.js.org/collection/qingicon?icon=qingicon:archive-close */
+    case ArchiveClose = 'qingicon:archive-close';
 
     /** @see https://icones.js.org/collection/qingicon?icon=qingicon:archive-line */
     case ArchiveLine = 'qingicon:archive-line';
@@ -1417,6 +1423,9 @@ enum Qingicon: string
     /** @see https://icones.js.org/collection/qingicon?icon=qingicon:box-arrow-up */
     case BoxArrowUp = 'qingicon:box-arrow-up';
 
+    /** @see https://icones.js.org/collection/qingicon?icon=qingicon:box-close */
+    case BoxClose = 'qingicon:box-close';
+
     /** @see https://icones.js.org/collection/qingicon?icon=qingicon:box-line */
     case BoxLine = 'qingicon:box-line';
 
@@ -1434,6 +1443,9 @@ enum Qingicon: string
 
     /** @see https://icones.js.org/collection/qingicon?icon=qingicon:box-open-arrow-up */
     case BoxOpenArrowUp = 'qingicon:box-open-arrow-up';
+
+    /** @see https://icones.js.org/collection/qingicon?icon=qingicon:box-open-close */
+    case BoxOpenClose = 'qingicon:box-open-close';
 
     /** @see https://icones.js.org/collection/qingicon?icon=qingicon:box-open-line */
     case BoxOpenLine = 'qingicon:box-open-line';
@@ -6432,6 +6444,9 @@ enum Qingicon: string
 
     /** @see https://icones.js.org/collection/qingicon?icon=qingicon:inbox-arrow-up */
     case InboxArrowUp = 'qingicon:inbox-arrow-up';
+
+    /** @see https://icones.js.org/collection/qingicon?icon=qingicon:inbox-close */
+    case InboxClose = 'qingicon:inbox-close';
 
     /** @see https://icones.js.org/collection/qingicon?icon=qingicon:inbox-line */
     case InboxLine = 'qingicon:inbox-line';

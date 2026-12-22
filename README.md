@@ -49,7 +49,7 @@ To render these icons in a Laravel app, install it alongside [Laravel Iconify AP
 | | |
 |---|---|
 | Iconify prefix | `qingicon` |
-| Icons | 3,966 |
+| Icons | 3,971 |
 | Deprecated icons | 0 (hidden by Iconify, still rendered) |
 | Author | [Asorn](https://github.com/asorn/qingicon-open) |
 | License | [Apache 2.0](https://github.com/asorn/qingicon-open/blob/main/LICENSE) (`Apache-2.0`) |
